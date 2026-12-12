@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Generated large mock data (khong day file du lieu qua nang len GitHub)
+data/*.csv
+data/*.json
